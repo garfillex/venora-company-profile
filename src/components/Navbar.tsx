@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Logo } from "./Logo";
+import { WA, external } from "@/lib/contact";
 
 const links = [
   { href: "#fitur", label: "Fitur" },
@@ -42,7 +43,8 @@ export function Navbar() {
             Masuk
           </a>
           <a
-            href="#bantuan"
+            href={WA.demo}
+            {...external}
             className="rounded-md bg-accent px-4 py-2 text-sm font-semibold text-white transition-colors duration-200 hover:bg-accent-ink"
           >
             Minta Demo
@@ -80,7 +82,7 @@ export function Navbar() {
             <a href="#masuk" className="rounded-md border border-line py-2.5 text-center text-sm font-semibold text-ink">
               Masuk
             </a>
-            <a href="#bantuan" className="rounded-md bg-accent py-2.5 text-center text-sm font-semibold text-white">
+            <a href={WA.demo} {...external} className="rounded-md bg-accent py-2.5 text-center text-sm font-semibold text-white">
               Minta Demo
             </a>
           </div>

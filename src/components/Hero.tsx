@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { ArrowRight, Check, CircleDot, QrCode, Wallet } from "lucide-react";
 import { cx, rp } from "@/lib/format";
+import { WA, external } from "@/lib/contact";
 
 type Status = "lunas" | "dp" | "verifikasi" | "member" | "blokir";
 
@@ -181,7 +182,8 @@ export function Hero() {
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
             <a
               id="mulai"
-              href="#bantuan"
+              href={WA.demo}
+              {...external}
               className="inline-flex items-center justify-center gap-2 rounded-md bg-lime px-5 py-3 text-[15px] font-semibold text-lime-ink transition-colors duration-200 hover:bg-[#BEF264]"
             >
               Minta Demo

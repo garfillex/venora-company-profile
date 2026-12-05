@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { cx, rp } from "@/lib/format";
 import { SectionHead } from "./SectionHead";
+import { WA, external } from "@/lib/contact";
 
 type Plan = {
   id: string;
@@ -190,7 +191,8 @@ function Receipt({ plan, yearly, no }: { plan: Plan; yearly: boolean; no: number
         </p>
 
         <a
-          href="#bantuan"
+          href={WA.plan(plan.name)}
+          {...external}
           className={cx(
             "mt-6 block rounded-md py-2.5 text-center text-sm font-semibold transition-colors duration-200",
             plan.pick ? "bg-accent text-white hover:bg-accent-ink" : "border border-accent text-accent hover:bg-accent hover:text-white",

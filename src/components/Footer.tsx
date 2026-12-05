@@ -1,5 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import { Logo } from "./Logo";
+import { WA, external } from "@/lib/contact";
 
 const COLS = [
   {
@@ -36,7 +37,8 @@ export function Footer() {
           </div>
           <div className="flex flex-col gap-3 lg:col-span-4 lg:items-end">
             <a
-              href="#bantuan"
+              href={WA.demo}
+              {...external}
               className="inline-flex items-center justify-center gap-2 rounded-md bg-lime px-6 py-3 text-[15px] font-semibold text-lime-ink transition-colors duration-200 hover:bg-[#BEF264]"
             >
               Minta Demo
@@ -61,7 +63,11 @@ export function Footer() {
               <ul className="mt-3 space-y-2">
                 {c.links.map((l) => (
                   <li key={l}>
-                    <a href="#" className="text-sm text-stone transition-colors duration-200 hover:text-ink">
+                    <a
+                      href={l === "Hubungi kami" ? WA.chat : "#"}
+                      {...(l === "Hubungi kami" ? external : {})}
+                      className="text-sm text-stone transition-colors duration-200 hover:text-ink"
+                    >
                       {l}
                     </a>
                   </li>

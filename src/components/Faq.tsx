@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Plus } from "lucide-react";
 import { cx } from "@/lib/format";
 import { SectionHead } from "./SectionHead";
+import { WA, external } from "@/lib/contact";
 
 const QA = [
   {
@@ -40,7 +41,8 @@ export function Faq() {
             Pertanyaan lain bisa dikirim lewat WhatsApp ke tim Venora.
           </p>
           <a
-            href="#"
+            href={WA.chat}
+            {...external}
             className="mt-5 inline-flex rounded-md bg-accent px-4 py-2 text-sm font-semibold text-white transition-colors duration-200 hover:bg-accent-ink"
           >
             Chat tim Venora
