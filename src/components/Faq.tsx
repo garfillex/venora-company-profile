@@ -20,7 +20,7 @@ const QA = [
   },
   {
     q: "Bagaimana uang dari booking online sampai ke saya?",
-    a: "Pembayaran QRIS masuk ke akun pembayaran venue Anda, bukan ditahan Venora. Kode unik di nominal membuat setiap pembayaran otomatis cocok dengan booking-nya. Biaya QRIS mengikuti ketentuan penyedia pembayaran dan ditampilkan sebelum Anda mengaktifkannya.",
+    a: "Pembayaran QRIS masuk ke akun pembayaran venue Anda. Kode unik di nominal membuat setiap pembayaran otomatis cocok dengan booking-nya. Biaya QRIS mengikuti ketentuan penyedia pembayaran dan ditampilkan sebelum Anda mengaktifkannya.",
   },
   {
     q: "Saya masih pakai buku dan Excel. Pindahnya repot?",
@@ -37,7 +37,7 @@ export function Faq() {
         <div className="lg:col-span-4">
           <SectionHead index="05" label="Bantuan" title="Yang biasanya ditanyakan dulu." />
           <p className="mt-4 text-sm text-stone">
-            Masih ragu? Tanya langsung lewat WhatsApp. Yang membalas orang, bukan bot.
+            Pertanyaan lain bisa dikirim lewat WhatsApp ke tim Venora.
           </p>
           <a
             href="#"

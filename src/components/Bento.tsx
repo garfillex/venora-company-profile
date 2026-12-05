@@ -56,7 +56,7 @@ export function Bento() {
             className="lg:col-span-4 lg:row-span-2"
             icon={CalendarClock}
             title="Jadwal realtime di semua tablet"
-            desc="Dua kasir menekan slot yang sama? Yang pertama menang, yang kedua langsung diberi tahu."
+            desc="Dua kasir menekan slot yang sama: yang pertama tercatat, yang kedua langsung diberi tahu."
           >
             <div className="rounded-md border border-line">
               <div className="flex items-center justify-between border-b border-line px-3 py-2">
@@ -165,7 +165,7 @@ export function Bento() {
             </div>
           </Card>
 
-          <Card className="lg:col-span-2" icon={ScrollText} title="Riwayat aktivitas" desc="Siapa, kapan, alasannya apa. Tidak bisa dihapus.">
+          <Card className="lg:col-span-2" icon={ScrollText} title="Riwayat aktivitas" desc="Setiap batal, void, dan kas keluar tercatat dengan nama staf dan alasannya.">
             <ul className="space-y-1.5 text-xs">
               {[
                 ["19:20", "Dedi", "Kas keluar · beli es batu"],

@@ -170,20 +170,13 @@ export function Hero() {
     <section className="bg-navy">
       <div className="mx-auto grid max-w-6xl gap-12 px-4 pb-16 pt-12 sm:px-6 sm:pt-20 lg:grid-cols-12 lg:gap-10 lg:pb-24">
         <div className="min-w-0 lg:col-span-5 lg:pt-6">
-          <p className="num inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-[11px] uppercase tracking-[0.1em] text-navy-muted">
-            <span className="h-1.5 w-1.5 rounded-full bg-lime" />
-            Untuk semua venue olahraga
-          </p>
+          <p className="num text-xs uppercase tracking-[0.12em] text-navy-muted">Untuk venue olahraga</p>
           <h1 className="mt-6 text-[40px] font-extrabold leading-[1.02] text-white sm:text-[56px] lg:text-[44px] xl:text-[58px]">
-            Jadwal penuh.
-            <br />
-            Kas cocok.
-            <br />
-            <span className="text-lime">Pulang tepat waktu.</span>
+            Booking lapangan dan kasir venue, <span className="text-lime">di satu tablet.</span>
           </h1>
           <p className="mt-6 max-w-md text-base leading-relaxed text-navy-muted sm:text-[17px]">
-            Jadwal, booking online, kasir, dan tutup shift di satu aplikasi.
-            Semua fitur ada di setiap paket. Tidak ada biaya per modul.
+            Pemain booking dan bayar DP sendiri. Kasir mencatat sewa, jajanan, dan tutup shift
+            di aplikasi yang sama. Pemilik melihat angkanya dari HP.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
             <a
@@ -201,20 +194,7 @@ export function Hero() {
               Lihat cara kerjanya
             </a>
           </div>
-          <p className="num mt-4 text-xs text-navy-muted">Demo bersama tim kami · Tanpa komitmen</p>
-
-          <dl className="mt-10 grid max-w-md grid-cols-3 border-t border-white/15 pt-6">
-            {[
-              ["≤2 dtk", "jadwal sinkron antar tablet"],
-              ["Rp0", "biaya tambahan per modul"],
-              ["QRIS", "dicocokkan otomatis"],
-            ].map(([k, v]) => (
-              <div key={k} className="pr-3">
-                <dt className="num text-lg font-semibold text-white">{k}</dt>
-                <dd className="mt-1 text-xs leading-snug text-navy-muted">{v}</dd>
-              </div>
-            ))}
-          </dl>
+          <p className="num mt-4 text-xs text-navy-muted">Demo gratis, dijadwalkan lewat WhatsApp</p>
         </div>
 
         <div className="min-w-0 lg:col-span-7">

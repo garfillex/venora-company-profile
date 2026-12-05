@@ -62,7 +62,7 @@ const SEGMENTS: Segment[] = [
     id: "badminton",
     tab: "Badminton & GOR",
     who: "Banyak lapangan, harga per jam rendah, volume transaksi tinggi.",
-    note: "Selisih Rp10.000 per shift terlihat kecil. Setahun jadi jutaan.",
+    note: "Selisih Rp10.000 per shift, dua shift sehari, jadi Rp7,3 juta setahun.",
     rows: [
       {
         problem: "Kasir ganti shift, uang di laci tidak pernah pas.",
@@ -102,7 +102,7 @@ const SEGMENTS: Segment[] = [
     id: "multi",
     tab: "Banyak venue",
     who: "Satu pemilik, dua venue atau lebih, admin dan kasir berbeda di tiap lokasi.",
-    note: "Anda tidak bisa ada di tiga lokasi sekaligus. Laporan Anda bisa.",
+    note: "Rekap tiga venue tidak seharusnya menunggu akhir bulan.",
     rows: [
       {
         problem: "Setiap venue pakai cara catat sendiri. Rekap akhir bulan makan dua hari.",
@@ -114,7 +114,7 @@ const SEGMENTS: Segment[] = [
       },
       {
         problem: "Tablet kasir hilang atau ganti perangkat.",
-        fix: "Lepas tablet dari backoffice dengan kode pemilik. Data tetap di server, bukan di tablet.",
+        fix: "Lepas tablet dari backoffice dengan kode pemilik. Data tersimpan di server, jadi tidak ikut hilang.",
       },
       {
         problem: "Harga beda per venue dan per jam.",

@@ -28,11 +28,10 @@ export function Footer() {
         <div className="mx-auto grid max-w-6xl gap-8 px-4 py-16 sm:px-6 sm:py-20 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
             <h2 className="text-[32px] font-extrabold leading-[1.05] text-white sm:text-[48px]">
-              Malam ini, tutup shift
-              <br className="hidden sm:block" /> <span className="text-lime">dalam lima menit.</span>
+              Coba dulu dengan <span className="text-lime">jadwal venue Anda.</span>
             </h2>
             <p className="mt-4 max-w-lg text-base text-navy-muted">
-              Ceritakan venue Anda. Kami tunjukkan Venora dengan lapangan dan harga Anda sendiri, lalu bantu pasang sampai jalan.
+              Kirim daftar lapangan atau meja dan harga per jamnya. Tim kami menyiapkan demo dengan data itu, lalu membantu pemasangan di venue Anda.
             </p>
           </div>
           <div className="flex flex-col gap-3 lg:col-span-4 lg:items-end">
@@ -43,7 +42,7 @@ export function Footer() {
               Minta Demo
               <ArrowRight size={16} />
             </a>
-            <p className="num text-xs text-navy-muted">Demo bersama tim kami · Tanpa komitmen</p>
+            <p className="num text-xs text-navy-muted">Demo gratis, dijadwalkan lewat WhatsApp</p>
           </div>
         </div>
       </section>
@@ -53,7 +52,7 @@ export function Footer() {
           <div className="lg:col-span-2">
             <Logo />
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-stone">
-              Kasir dan booking untuk semua venue olahraga di Indonesia, dari lapangan sampai meja billiard.
+              Kasir dan booking untuk venue olahraga di Indonesia: lapangan, GOR, dan meja billiard.
             </p>
           </div>
           {COLS.map((c) => (

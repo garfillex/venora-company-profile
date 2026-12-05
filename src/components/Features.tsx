@@ -12,8 +12,8 @@ export function Features() {
         <SectionHead
           index="02"
           label="Fitur"
-          title="Dibuat dari kejadian nyata di meja kasir."
-          sub="Tiga pekerjaan yang paling banyak makan waktu pengelola venue. Coba sendiri di contoh di bawah."
+          title="Tiga pekerjaan yang biasanya dikerjakan manual."
+          sub="Tutup shift, booking, dan tagihan. Contoh di bawah bisa diisi dan diklik."
         />
 
         <div className="mt-14 space-y-20 sm:space-y-28">
