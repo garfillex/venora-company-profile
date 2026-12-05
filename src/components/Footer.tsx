@@ -26,7 +26,7 @@ export function Footer() {
     <footer>
       {/* CTA penutup */}
       <section className="bg-navy">
-        <div className="mx-auto grid max-w-6xl gap-8 px-4 py-16 sm:px-6 sm:py-20 lg:grid-cols-12 lg:items-end">
+        <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
             <h2 className="text-[32px] font-extrabold leading-[1.05] text-white sm:text-[48px]">
               Coba dulu dengan <span className="text-lime">jadwal venue Anda.</span>
@@ -49,7 +49,7 @@ export function Footer() {
         </div>
       </section>
 
-      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+      <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-6">
           <div className="lg:col-span-2">
             <Logo />
@@ -77,7 +77,7 @@ export function Footer() {
           ))}
         </div>
 
-        <div className="mt-12 flex flex-col gap-3 border-t border-line pt-6 text-xs text-stone sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-10 flex flex-col gap-3 border-t border-line pt-6 text-xs text-stone sm:flex-row sm:items-center sm:justify-between">
           <p className="num">© 2026 Venora</p>
           <div className="flex gap-5">
             <a href="#" className="hover:text-ink">Syarat layanan</a>

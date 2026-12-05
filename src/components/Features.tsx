@@ -8,7 +8,7 @@ import { SectionHead } from "./SectionHead";
 export function Features() {
   return (
     <section id="fitur" className="border-b border-line">
-      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
+      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
         <SectionHead
           index="02"
           label="Fitur"
@@ -16,7 +16,7 @@ export function Features() {
           sub="Tutup shift, booking, dan tagihan. Contoh di bawah bisa diisi dan diklik."
         />
 
-        <div className="mt-14 space-y-20 sm:space-y-28">
+        <div className="mt-10 space-y-12 sm:space-y-16">
           <Block
             tag="Tutup shift"
             title="Tidak perlu lagi rekap manual tengah malam."
@@ -68,7 +68,7 @@ function Block({
   reverse?: boolean;
 }) {
   return (
-    <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-12">
+    <div className="grid items-center gap-6 lg:grid-cols-12 lg:gap-10">
       <div className={cx("lg:col-span-5", reverse && "lg:order-2")}>
         <p className="num inline-block rounded-full bg-lime px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.1em] text-lime-ink">{tag}</p>
         <h3 className="mt-3 text-2xl font-bold leading-tight text-ink sm:text-[32px]">{title}</h3>

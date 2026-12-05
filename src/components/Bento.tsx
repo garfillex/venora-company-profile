@@ -41,7 +41,7 @@ const WEEK = [
 export function Bento() {
   return (
     <section className="bg-navy">
-      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
+      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
         <SectionHead
           index="03"
           dark
@@ -50,7 +50,7 @@ export function Bento() {
           sub="Booking yang dibayar di web langsung muncul di tablet kasir. Kasir tutup shift, angkanya langsung ada di HP pemilik."
         />
 
-        <div className="mt-12 grid gap-3 sm:grid-cols-2 lg:grid-cols-6">
+        <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-6">
           {/* Jadwal realtime — besar */}
           <Card
             className="lg:col-span-4 lg:row-span-2"

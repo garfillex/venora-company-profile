@@ -73,7 +73,7 @@ export function Pricing() {
 
   return (
     <section id="harga" className="border-b border-line">
-      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
+      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <SectionHead
             index="04"
@@ -108,13 +108,13 @@ export function Pricing() {
           </div>
         </div>
 
-        <div className="mt-12 grid gap-4 md:grid-cols-3">
+        <div className="mt-8 grid gap-4 md:grid-cols-3">
           {PLANS.map((p, i) => (
             <Receipt key={p.id} plan={p} yearly={yearly} no={i + 1} />
           ))}
         </div>
 
-        <p className="mt-8 text-sm text-stone">
+        <p className="mt-6 text-sm text-stone">
           Enterprise dihitung dari kebutuhan Anda: jumlah venue, lapangan, perangkat, dan integrasi.
         </p>
       </div>

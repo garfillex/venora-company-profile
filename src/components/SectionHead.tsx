@@ -21,9 +21,9 @@ export function SectionHead({
         </span>
         <span className={dark ? "text-navy-muted" : "text-accent"}>{label}</span>
       </p>
-      <h2 className={`mt-4 text-[28px] font-bold leading-[1.1] sm:text-[40px] ${dark ? "text-white" : "text-ink"}`}>{title}</h2>
+      <h2 className={`mt-3 text-[28px] font-bold leading-[1.1] sm:text-[40px] ${dark ? "text-white" : "text-ink"}`}>{title}</h2>
       {sub && (
-        <p className={`mt-4 text-[15px] leading-relaxed sm:text-base ${dark ? "text-navy-muted" : "text-stone"}`}>{sub}</p>
+        <p className={`mt-3 text-[15px] leading-relaxed sm:text-base ${dark ? "text-navy-muted" : "text-stone"}`}>{sub}</p>
       )}
     </div>
   );

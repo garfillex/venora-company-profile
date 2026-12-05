@@ -169,17 +169,17 @@ const STATUS: Record<Status, { label: string; block: string; dot: string }> = {
 export function Hero() {
   return (
     <section className="bg-navy">
-      <div className="mx-auto grid max-w-6xl gap-12 px-4 pb-16 pt-12 sm:px-6 sm:pt-20 lg:grid-cols-12 lg:gap-10 lg:pb-24">
-        <div className="min-w-0 lg:col-span-5 lg:pt-6">
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 pb-12 pt-10 sm:px-6 sm:pt-14 lg:grid-cols-12 lg:items-center lg:gap-10 lg:pb-16 lg:pt-14">
+        <div className="min-w-0 lg:col-span-5">
           <p className="num text-xs uppercase tracking-[0.12em] text-navy-muted">Untuk venue olahraga</p>
-          <h1 className="mt-6 text-[40px] font-extrabold leading-[1.02] text-white sm:text-[56px] lg:text-[44px] xl:text-[58px]">
+          <h1 className="mt-4 text-[40px] font-extrabold leading-[1.02] text-white sm:text-[56px] lg:text-[44px] xl:text-[58px]">
             Booking lapangan dan kasir venue, <span className="text-lime">di satu tablet.</span>
           </h1>
-          <p className="mt-6 max-w-md text-base leading-relaxed text-navy-muted sm:text-[17px]">
+          <p className="mt-5 max-w-md text-base leading-relaxed text-navy-muted sm:text-[17px]">
             Pemain booking dan bayar DP sendiri. Kasir mencatat sewa, jajanan, dan tutup shift
             di aplikasi yang sama. Pemilik melihat angkanya dari HP.
           </p>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
             <a
               id="mulai"
               href={WA.demo}

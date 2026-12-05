@@ -130,7 +130,7 @@ export function UseCases() {
 
   return (
     <section id="solusi" className="border-b border-line bg-paper">
-      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
+      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
         <SectionHead
           index="01"
           label="Solusi"
@@ -138,7 +138,7 @@ export function UseCases() {
           sub="Masalah venue futsal tidak sama dengan meja billiard. Pilih yang paling mirip dengan usaha Anda."
         />
 
-        <div className="mt-10 grid gap-6 lg:grid-cols-12 lg:gap-10">
+        <div className="mt-8 grid gap-6 lg:grid-cols-12 lg:gap-10">
           <div role="tablist" aria-label="Jenis usaha" className="flex min-w-0 gap-2 overflow-x-auto lg:col-span-4 lg:flex-col lg:gap-0 lg:overflow-visible">
             {SEGMENTS.map((s, i) => {
               const active = s.id === id;

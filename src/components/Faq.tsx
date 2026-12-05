@@ -34,7 +34,7 @@ export function Faq() {
 
   return (
     <section id="bantuan" className="border-b border-line bg-paper">
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-16 sm:px-6 sm:py-24 lg:grid-cols-12">
+      <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 sm:py-16 lg:py-20 lg:grid-cols-12">
         <div className="lg:col-span-4">
           <SectionHead index="05" label="Bantuan" title="Yang biasanya ditanyakan dulu." />
           <p className="mt-4 text-sm text-stone">
