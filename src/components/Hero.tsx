@@ -169,13 +169,13 @@ const STATUS: Record<Status, { label: string; block: string; dot: string }> = {
 export function Hero() {
   return (
     <section className="bg-navy">
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 pb-12 pt-10 sm:px-6 sm:pt-14 lg:grid-cols-12 lg:items-center lg:gap-10 lg:pb-16 lg:pt-14">
+      <div className="mx-auto grid max-w-[1240px] gap-10 px-4 pb-12 pt-10 sm:px-6 sm:pt-14 lg:grid-cols-12 lg:items-center lg:gap-10 lg:pb-16 lg:pt-14">
         <div className="min-w-0 lg:col-span-5">
-          <p className="num text-xs uppercase tracking-[0.12em] text-navy-muted">Untuk venue olahraga</p>
-          <h1 className="mt-4 text-[40px] font-extrabold leading-[1.02] text-white sm:text-[56px] lg:text-[44px] xl:text-[58px]">
+          <p className="text-sm font-semibold text-navy-muted">Untuk venue olahraga</p>
+          <h1 className="mt-4 text-[42px] font-extrabold leading-[1.02] tracking-[-0.042em] text-white sm:text-[56px] lg:text-[52px] xl:text-[64px]">
             Booking lapangan dan kasir venue, <span className="text-lime">di satu tablet.</span>
           </h1>
-          <p className="mt-5 max-w-md text-base leading-relaxed text-navy-muted sm:text-[17px]">
+          <p className="mt-5 max-w-lg text-[17px] leading-[1.6] text-navy-muted sm:text-[19px]">
             Pemain booking dan bayar DP sendiri. Kasir mencatat sewa, jajanan, dan tutup shift
             di aplikasi yang sama. Pemilik melihat angkanya dari HP.
           </p>
@@ -196,7 +196,7 @@ export function Hero() {
               Lihat cara kerjanya
             </a>
           </div>
-          <p className="num mt-4 text-xs text-navy-muted">Demo gratis, dijadwalkan lewat WhatsApp</p>
+          <p className="mt-4 text-sm text-navy-muted">Demo gratis, dijadwalkan lewat WhatsApp</p>
         </div>
 
         <div className="min-w-0 lg:col-span-7">

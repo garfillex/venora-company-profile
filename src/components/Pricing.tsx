@@ -73,7 +73,7 @@ export function Pricing() {
 
   return (
     <section id="harga" className="border-b border-line">
-      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
+      <div className="mx-auto max-w-[1240px] px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <SectionHead
             index="04"
@@ -102,7 +102,7 @@ export function Pricing() {
                 </button>
               ))}
             </div>
-            <p className="num text-xs text-stone">
+            <p className="text-sm text-stone">
               Tahunan: bayar 10 bulan, pakai 12. <span className={cx("rounded px-1.5 py-0.5 font-semibold", yearly ? "bg-lime text-lime-ink" : "bg-mist text-stone")}>Hemat 2 bulan</span>
             </p>
           </div>
@@ -131,7 +131,7 @@ function Receipt({ plan, yearly, no }: { plan: Plan; yearly: boolean; no: number
   return (
     <div className="relative">
       {plan.pick && (
-        <span className="num absolute -top-2.5 right-4 z-10 rounded bg-lime px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-lime-ink">
+        <span className="absolute -top-3 right-4 z-10 rounded-full bg-lime px-2.5 py-0.5 text-xs font-bold text-lime-ink">
           Paling banyak dipilih
         </span>
       )}
@@ -150,8 +150,8 @@ function Receipt({ plan, yearly, no }: { plan: Plan; yearly: boolean; no: number
       >
         <header className="text-center">
           <p className="num text-[10px] uppercase tracking-[0.2em] text-stone">Venora · Paket</p>
-          <h3 className="mt-1 text-xl font-extrabold text-ink">{plan.name}</h3>
-          <p className="mt-1 text-xs text-stone">{plan.forWho}</p>
+          <h3 className="mt-1 text-2xl font-extrabold text-ink">{plan.name}</h3>
+          <p className="mt-1 text-sm text-stone">{plan.forWho}</p>
           <p className="num mt-2 text-[10px] text-muted">
             NO. {String(no).padStart(4, "0")} · {custom ? "SESUAI KONTRAK" : yearly ? "12 BULAN" : "1 BULAN"}
           </p>

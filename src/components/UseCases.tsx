@@ -130,7 +130,7 @@ export function UseCases() {
 
   return (
     <section id="solusi" className="border-b border-line bg-paper">
-      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
+      <div className="mx-auto max-w-[1240px] px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
         <SectionHead
           index="01"
           label="Solusi"
@@ -150,7 +150,7 @@ export function UseCases() {
                   onClick={() => setId(s.id)}
                   className={cx(
                     "shrink-0 rounded-md border px-3 py-2 text-left text-sm font-semibold transition-colors duration-200",
-                    "lg:flex lg:items-center lg:justify-between lg:rounded-none lg:border-0 lg:border-t lg:px-0 lg:py-4 lg:text-base",
+                    "lg:flex lg:items-center lg:justify-between lg:rounded-none lg:border-0 lg:border-t lg:px-0 lg:py-4 lg:text-lg",
                     active
                       ? "border-navy bg-navy text-white lg:border-t-2 lg:border-accent lg:bg-transparent lg:text-navy"
                       : "border-line bg-white text-stone hover:text-navy lg:border-line lg:bg-transparent",
@@ -173,21 +173,21 @@ export function UseCases() {
           <div className="min-w-0 lg:col-span-8">
             <div className="overflow-hidden rounded-lg border border-line bg-white">
               <div className="bg-navy p-5 sm:p-6">
-                <p className="text-sm text-navy-muted">{seg.who}</p>
-                <p className="mt-2 text-lg font-bold leading-snug text-white sm:text-xl">{seg.note}</p>
+                <p className="text-[15px] text-navy-muted">{seg.who}</p>
+                <p className="mt-2 text-xl font-extrabold leading-[1.25] tracking-[-0.02em] text-white sm:text-[22px]">{seg.note}</p>
               </div>
               <div className="hidden grid-cols-2 border-b border-line px-6 py-2 sm:grid">
-                <p className="num text-[11px] uppercase tracking-[0.1em] text-warn">Yang terjadi sekarang</p>
-                <p className="num pl-6 text-[11px] uppercase tracking-[0.1em] text-accent">Dengan Venora</p>
+                <p className="text-sm font-semibold text-warn">Yang terjadi sekarang</p>
+                <p className="pl-6 text-sm font-semibold text-accent">Dengan Venora</p>
               </div>
               <ol className="divide-y divide-line">
                 {seg.rows.map((r, i) => (
                   <li key={r.problem} className="grid gap-2 p-5 sm:grid-cols-2 sm:gap-0 sm:p-6">
-                    <p className="flex gap-3 text-[15px] leading-relaxed text-stone sm:pr-6">
+                    <p className="flex gap-3 text-base leading-[1.55] text-stone sm:pr-6">
                       <span className="num pt-0.5 text-xs font-semibold text-warn">{String(i + 1).padStart(2, "0")}</span>
                       <span>{r.problem}</span>
                     </p>
-                    <p className="ml-7 rounded-r-md bg-accent-soft py-2.5 pl-4 pr-3 text-[15px] font-medium leading-relaxed text-navy shadow-[inset_3px_0_0_#2563EB] sm:ml-6">
+                    <p className="ml-7 rounded-r-md bg-accent-soft py-2.5 pl-4 pr-3 text-base font-medium leading-[1.55] text-navy shadow-[inset_3px_0_0_#2563EB] sm:ml-6">
                       {r.fix}
                     </p>
                   </li>

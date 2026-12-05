@@ -26,12 +26,12 @@ export function Footer() {
     <footer>
       {/* CTA penutup */}
       <section className="bg-navy">
-        <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-12 lg:items-end">
+        <div className="mx-auto grid max-w-[1240px] gap-8 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
-            <h2 className="text-[32px] font-extrabold leading-[1.05] text-white sm:text-[48px]">
+            <h2 className="text-[34px] font-extrabold leading-[1.04] tracking-[-0.04em] text-white sm:text-[48px] lg:text-[56px]">
               Coba dulu dengan <span className="text-lime">jadwal venue Anda.</span>
             </h2>
-            <p className="mt-4 max-w-lg text-base text-navy-muted">
+            <p className="mt-4 max-w-xl text-base leading-[1.6] text-navy-muted sm:text-lg">
               Kirim daftar lapangan atau meja dan harga per jamnya. Tim kami menyiapkan demo dengan data itu, lalu membantu pemasangan di venue Anda.
             </p>
           </div>
@@ -44,12 +44,12 @@ export function Footer() {
               Minta Demo
               <ArrowRight size={16} />
             </a>
-            <p className="num text-xs text-navy-muted">Demo gratis, dijadwalkan lewat WhatsApp</p>
+            <p className="text-sm text-navy-muted">Demo gratis, dijadwalkan lewat WhatsApp</p>
           </div>
         </div>
       </section>
 
-      <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+      <div className="mx-auto max-w-[1240px] px-4 py-10 sm:px-6">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-6">
           <div className="lg:col-span-2">
             <Logo />
@@ -59,7 +59,7 @@ export function Footer() {
           </div>
           {COLS.map((c) => (
             <nav key={c.title} aria-label={c.title}>
-              <p className="num text-[11px] font-semibold uppercase tracking-[0.12em] text-accent">{c.title}</p>
+              <p className="text-sm font-bold text-ink">{c.title}</p>
               <ul className="mt-3 space-y-2">
                 {c.links.map((l) => (
                   <li key={l}>
@@ -78,7 +78,7 @@ export function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col gap-3 border-t border-line pt-6 text-xs text-stone sm:flex-row sm:items-center sm:justify-between">
-          <p className="num">© 2026 Venora</p>
+          <p>© 2026 Venora</p>
           <div className="flex gap-5">
             <a href="#" className="hover:text-ink">Syarat layanan</a>
             <a href="#" className="hover:text-ink">Kebijakan privasi</a>

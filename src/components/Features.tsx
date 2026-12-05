@@ -8,7 +8,7 @@ import { SectionHead } from "./SectionHead";
 export function Features() {
   return (
     <section id="fitur" className="border-b border-line">
-      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
+      <div className="mx-auto max-w-[1240px] px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
         <SectionHead
           index="02"
           label="Fitur"
@@ -68,13 +68,13 @@ function Block({
   reverse?: boolean;
 }) {
   return (
-    <div className="grid items-center gap-6 lg:grid-cols-12 lg:gap-10">
-      <div className={cx("lg:col-span-5", reverse && "lg:order-2")}>
-        <p className="num inline-block rounded-full bg-lime px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.1em] text-lime-ink">{tag}</p>
-        <h3 className="mt-3 text-2xl font-bold leading-tight text-ink sm:text-[32px]">{title}</h3>
+    <div className="grid items-start gap-6 lg:grid-cols-12 lg:gap-10">
+      <div className={cx("lg:col-span-5 lg:pt-6", reverse && "lg:order-2")}>
+        <p className="inline-block rounded-full bg-lime px-3 py-1 text-sm font-semibold text-lime-ink">{tag}</p>
+        <h3 className="mt-3 text-[26px] font-extrabold leading-[1.12] text-ink sm:text-[30px]">{title}</h3>
         <ul className="mt-6 divide-y divide-line border-y border-line">
           {points.map((p) => (
-            <li key={p} className="flex gap-3 py-3 text-[15px] leading-relaxed text-stone">
+            <li key={p} className="flex gap-3 py-3 text-base leading-[1.55] text-stone">
               <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent text-white">
                 <Check size={12} strokeWidth={3} />
               </span>

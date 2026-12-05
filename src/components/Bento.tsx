@@ -20,9 +20,9 @@ function Card({
         <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-accent-soft text-accent">
           <Icon size={15} />
         </span>
-        <h3 className="text-[15px] font-bold text-ink">{title}</h3>
+        <h3 className="text-base font-extrabold tracking-[-0.015em] text-ink">{title}</h3>
       </div>
-      <p className="mt-1.5 text-sm leading-relaxed text-stone">{desc}</p>
+      <p className="mt-1.5 text-[15px] leading-[1.5] text-stone">{desc}</p>
       <div className="mt-5 flex-1">{children}</div>
     </article>
   );
@@ -41,7 +41,7 @@ const WEEK = [
 export function Bento() {
   return (
     <section className="bg-navy">
-      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
+      <div className="mx-auto max-w-[1240px] px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
         <SectionHead
           index="03"
           dark

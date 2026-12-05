@@ -34,10 +34,10 @@ export function Faq() {
 
   return (
     <section id="bantuan" className="border-b border-line bg-paper">
-      <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 sm:py-16 lg:py-20 lg:grid-cols-12">
+      <div className="mx-auto grid max-w-[1240px] gap-8 px-4 py-12 sm:px-6 sm:py-16 lg:py-20 lg:grid-cols-12">
         <div className="lg:col-span-4">
           <SectionHead index="05" label="Bantuan" title="Yang biasanya ditanyakan dulu." />
-          <p className="mt-4 text-sm text-stone">
+          <p className="mt-4 text-base text-stone">
             Pertanyaan lain bisa dikirim lewat WhatsApp ke tim Venora.
           </p>
           <a
@@ -61,7 +61,7 @@ export function Faq() {
                     aria-controls={`faq-${i}`}
                     className="flex w-full items-start justify-between gap-4 py-5 text-left"
                   >
-                    <span className="flex gap-4 text-[16px] font-semibold leading-snug text-ink sm:text-[17px]">
+                    <span className="flex gap-4 text-[17px] font-bold leading-snug tracking-[-0.01em] text-ink sm:text-lg">
                       <span className="num pt-0.5 text-xs font-semibold text-accent">{String(i + 1).padStart(2, "0")}</span>
                       {item.q}
                     </span>
@@ -83,7 +83,7 @@ export function Faq() {
                   )}
                 >
                   <div className="overflow-hidden">
-                    <p className="pb-5 pl-9 pr-8 text-[15px] leading-relaxed text-stone">{item.a}</p>
+                    <p className="pb-5 pl-9 pr-10 text-base leading-[1.6] text-stone">{item.a}</p>
                   </div>
                 </div>
               </li>
