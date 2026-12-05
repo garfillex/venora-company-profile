@@ -16,8 +16,8 @@
   --color-lime-ink: #1a2e05;
   --color-ok: #16a34a;
   --color-warn: #b45309;
-  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+  --font-sans: var(--font-figtree), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, Consolas, monospace;
 }
 
 html {
@@ -28,7 +28,7 @@ html {
 body {
   background: #ffffff;
   color: var(--color-ink);
-  font-family: var(--font-sans);
+  font-family: var(--font-figtree), system-ui, -apple-system, "Segoe UI", sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -37,7 +37,7 @@ h1, h2, h3 {
 }
 
 .num {
-  font-family: var(--font-mono);
+  font-family: var(--font-plex-mono), ui-monospace, Consolas, monospace;
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.01em;
 }

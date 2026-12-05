@@ -1,23 +1,24 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
+import { Figtree, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
 
-const jakarta = Plus_Jakarta_Sans({
-  variable: "--font-jakarta",
+const figtree = Figtree({
+  variable: "--font-figtree",
   subsets: ["latin"],
   display: "swap",
 });
 
-const jetbrains = JetBrains_Mono({
-  variable: "--font-jetbrains",
+const plexMono = IBM_Plex_Mono({
+  variable: "--font-plex-mono",
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
 });
 
 export const metadata: Metadata = {
   title: "Venora — Kasir & booking untuk venue olahraga",
   description:
-    "Jadwal lapangan, booking online, kasir, dan tutup shift dalam satu aplikasi. Untuk venue padel, futsal, badminton, dan mini soccer.",
+    "Jadwal, booking online, kasir, dan tutup shift dalam satu aplikasi. Untuk semua venue olahraga: padel, futsal, badminton, billiard, dan lainnya.",
 };
 
 export default function RootLayout({
@@ -25,7 +26,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="id">
-      <body className={`${jakarta.variable} ${jetbrains.variable}`}>
+      <body className={`${figtree.variable} ${plexMono.variable}`}>
         {children}
       </body>
     </html>

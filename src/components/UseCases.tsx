@@ -79,6 +79,26 @@ const SEGMENTS: Segment[] = [
     ],
   },
   {
+    id: "billiard",
+    tab: "Billiard & snooker",
+    who: "Meja disewa per jam atau main bebas, ramai sampai larut, banyak pesanan makanan dan minuman.",
+    note: "Argo yang lupa dimulai atau dihentikan bocor sedikit demi sedikit setiap malam.",
+    rows: [
+      {
+        problem: "Jam mulai main dicatat di kertas. Tamu bilang baru main satu jam.",
+        fix: "Argo meja dimulai dari tablet. Durasi dan biaya terlihat berjalan, dihitung otomatis saat dihentikan.",
+      },
+      {
+        problem: "Pesanan kopi dan mi ditulis terpisah, lupa digabung ke tagihan meja.",
+        fix: "Makanan dan minuman masuk open bill meja yang sama. Tamu bayar sekali di akhir.",
+      },
+      {
+        problem: "Meja VIP dipesan lewat chat. Tamu datang, mejanya sudah terisi.",
+        fix: "Meja bisa dibooking online seperti lapangan, lengkap dengan DP lewat QRIS.",
+      },
+    ],
+  },
+  {
     id: "multi",
     tab: "Banyak venue",
     who: "Satu pemilik, dua venue atau lebih, admin dan kasir berbeda di tiap lokasi.",
@@ -115,7 +135,7 @@ export function UseCases() {
           index="01"
           label="Solusi"
           title="Satu sistem yang mengikuti cara kerja usaha Anda."
-          sub="Masalah venue futsal tidak sama dengan GOR badminton. Pilih yang paling mirip dengan usaha Anda."
+          sub="Masalah venue futsal tidak sama dengan meja billiard. Pilih yang paling mirip dengan usaha Anda."
         />
 
         <div className="mt-10 grid gap-6 lg:grid-cols-12 lg:gap-10">

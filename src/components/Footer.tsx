@@ -8,7 +8,7 @@ const COLS = [
   },
   {
     title: "Solusi",
-    links: ["Padel & tenis", "Futsal & mini soccer", "Badminton & GOR", "Banyak venue"],
+    links: ["Padel & tenis", "Futsal & mini soccer", "Badminton & GOR", "Billiard & snooker", "Banyak venue"],
   },
   {
     title: "Harga",
@@ -53,7 +53,7 @@ export function Footer() {
           <div className="lg:col-span-2">
             <Logo />
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-stone">
-              Kasir dan booking untuk venue olahraga di Indonesia.
+              Kasir dan booking untuk semua venue olahraga di Indonesia, dari lapangan sampai meja billiard.
             </p>
           </div>
           {COLS.map((c) => (

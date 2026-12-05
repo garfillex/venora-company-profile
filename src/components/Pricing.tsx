@@ -31,7 +31,7 @@ const PLANS: Plan[] = [
     forWho: "Venue kecil, satu kasir per shift.",
     cap: [
       ["Venue", "1"],
-      ["Lapangan", "4"],
+      ["Lapangan / meja", "4"],
       ["Tablet kasir", "2"],
       ["Akun staf", "5"],
       ["Riwayat", "12 bln"],
@@ -45,7 +45,7 @@ const PLANS: Plan[] = [
     pick: true,
     cap: [
       ["Venue", "2"],
-      ["Lapangan", "10"],
+      ["Lapangan / meja", "10"],
       ["Tablet kasir", "5"],
       ["Akun staf", "15"],
       ["Riwayat", "24 bln"],
@@ -58,7 +58,7 @@ const PLANS: Plan[] = [
     forWho: "Sport center dan grup venue. Semua bisa diatur.",
     cap: [
       ["Venue", "Bebas"],
-      ["Lapangan", "Bebas"],
+      ["Lapangan / meja", "Bebas"],
       ["Tablet kasir", "Bebas"],
       ["Akun staf", "Bebas"],
       ["Riwayat", "Bebas"],

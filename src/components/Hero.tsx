@@ -102,6 +102,30 @@ const VENUES: Venue[] = [
     ],
   },
   {
+    id: "billiard",
+    tab: "Billiard",
+    name: "Cue Club Senopati",
+    slug: "cueclub-senopati",
+    courts: ["Meja 1", "Meja 2", "Meja 3", "Meja VIP"],
+    metrics: { booking: 37, revenue: 4_860_000, occupancy: 86, pending: 1 },
+    slots: [
+      { court: 0, start: 15, dur: 2, status: "lunas", name: "Main bebas · Arif", code: "BK-6B2D8F", total: 140_000, paid: 140_000, via: "Argo meja · tunai" },
+      { court: 0, start: 18, dur: 3, status: "member", name: "Liga Billiard Kamis", code: "MB-0027", total: 210_000, paid: 210_000, via: "Tagihan member" },
+      { court: 1, start: 16, dur: 2, status: "verifikasi", name: "Rendy & Gilang", code: "BK-3K9M1N", total: 140_000, paid: 140_381, via: "QRIS · kode unik 381" },
+      { court: 1, start: 19, dur: 4, status: "lunas", name: "Main bebas · Meja 2", code: "BK-8R4T6W", total: 280_000, paid: 280_000, via: "Argo meja · QRIS" },
+      { court: 2, start: 15, dur: 1, status: "blokir", name: "Ganti kain meja", code: "BLK-14", total: 0, paid: 0, via: "Ditutup pengelola" },
+      { court: 2, start: 17, dur: 2, status: "dp", name: "Latihan 8-ball", code: "BK-5V7X9Z", total: 140_000, paid: 70_000, via: "QRIS · DP 50%" },
+      { court: 2, start: 20, dur: 2, status: "lunas", name: "Yoga P.", code: "BK-2C4E6G", total: 140_000, paid: 140_000, via: "QRIS" },
+      { court: 3, start: 18, dur: 3, status: "dp", name: "Ulang tahun Kevin", code: "BK-9H1J3L", total: 450_000, paid: 225_000, via: "Transfer · DP 50%" },
+      { court: 3, start: 21, dur: 2, status: "lunas", name: "Hadi S.", code: "BK-4P6R8T", total: 300_000, paid: 300_000, via: "QRIS" },
+    ],
+    feed: [
+      { time: "18:52", text: "Kopi susu ×3 · Open bill Meja 2", amount: 66_000 },
+      { time: "18:40", text: "Argo Meja 1 dihentikan · 2 jam", amount: 140_000 },
+      { time: "18:15", text: "Tamu pindah Meja 3 → Meja VIP" },
+    ],
+  },
+  {
     id: "minisoccer",
     tab: "Mini Soccer",
     name: "Mini Soccer Sentul",
@@ -148,10 +172,10 @@ export function Hero() {
         <div className="min-w-0 lg:col-span-5 lg:pt-6">
           <p className="num inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-[11px] uppercase tracking-[0.1em] text-navy-muted">
             <span className="h-1.5 w-1.5 rounded-full bg-lime" />
-            Untuk venue padel, futsal, badminton
+            Untuk semua venue olahraga
           </p>
           <h1 className="mt-6 text-[40px] font-extrabold leading-[1.02] text-white sm:text-[56px] lg:text-[44px] xl:text-[58px]">
-            Lapangan penuh.
+            Jadwal penuh.
             <br />
             Kas cocok.
             <br />
