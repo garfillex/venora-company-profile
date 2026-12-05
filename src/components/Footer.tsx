@@ -58,7 +58,7 @@ export function Footer() {
           </div>
           {COLS.map((c) => (
             <nav key={c.title} aria-label={c.title}>
-              <p className="num text-[11px] uppercase tracking-[0.12em] text-ink">{c.title}</p>
+              <p className="num text-[11px] font-semibold uppercase tracking-[0.12em] text-accent">{c.title}</p>
               <ul className="mt-3 space-y-2">
                 {c.links.map((l) => (
                   <li key={l}>

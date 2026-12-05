@@ -94,7 +94,7 @@ export function Pricing() {
                   onClick={() => setYearly(o.v)}
                   className={cx(
                     "rounded px-4 py-1.5 text-sm font-semibold transition-colors duration-200",
-                    yearly === o.v ? "bg-white text-ink shadow-[0_0_0_1px_#E2E8F0]" : "text-stone hover:text-ink",
+                    yearly === o.v ? "bg-navy text-white" : "text-stone hover:text-navy",
                   )}
                 >
                   {o.l}
@@ -102,7 +102,7 @@ export function Pricing() {
               ))}
             </div>
             <p className="num text-xs text-stone">
-              Tahunan: bayar 10 bulan, pakai 12. <span className={yearly ? "text-accent" : ""}>Hemat 2 bulan.</span>
+              Tahunan: bayar 10 bulan, pakai 12. <span className={cx("rounded px-1.5 py-0.5 font-semibold", yearly ? "bg-lime text-lime-ink" : "bg-mist text-stone")}>Hemat 2 bulan</span>
             </p>
           </div>
         </div>
@@ -130,14 +130,14 @@ function Receipt({ plan, yearly, no }: { plan: Plan; yearly: boolean; no: number
   return (
     <div className="relative">
       {plan.pick && (
-        <span className="num absolute -top-2.5 right-4 z-10 rounded bg-accent px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-white">
+        <span className="num absolute -top-2.5 right-4 z-10 rounded bg-lime px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-lime-ink">
           Paling banyak dipilih
         </span>
       )}
       <article
         className={cx(
           "flex h-full flex-col border bg-white px-5 pb-8 pt-6",
-          plan.pick ? "border-ink" : "border-line",
+          plan.pick ? "border-2 border-accent" : "border-line",
         )}
         style={{
           // tepi bawah bergerigi seperti kertas struk
@@ -162,7 +162,7 @@ function Receipt({ plan, yearly, no }: { plan: Plan; yearly: boolean; no: number
           {MODULES.map((m) => (
             <li key={m} className="flex justify-between gap-2">
               <span className="truncate text-stone">{m}</span>
-              <span className="shrink-0 text-ink">Rp0</span>
+              <span className="shrink-0 font-semibold text-ok">Rp0</span>
             </li>
           ))}
         </ul>
@@ -183,7 +183,7 @@ function Receipt({ plan, yearly, no }: { plan: Plan; yearly: boolean; no: number
 
         <div className="num flex items-baseline justify-between">
           <span className="text-xs font-semibold uppercase tracking-wider text-ink">Total</span>
-          <span className="text-2xl font-bold text-ink">{custom ? "Custom" : rp(total)}</span>
+          <span className="text-2xl font-bold text-navy">{custom ? "Custom" : rp(total)}</span>
         </div>
         <p className="num mt-1 text-right text-[11px] text-stone">
           {custom ? "harga sesuai kebutuhan" : yearly ? `/tahun · setara ${rp(perMonth)}/bln` : "/bulan"}
@@ -193,7 +193,7 @@ function Receipt({ plan, yearly, no }: { plan: Plan; yearly: boolean; no: number
           href="#bantuan"
           className={cx(
             "mt-6 block rounded-md py-2.5 text-center text-sm font-semibold transition-colors duration-200",
-            plan.pick ? "bg-accent text-white hover:bg-accent-ink" : "border border-ink text-ink hover:bg-ink hover:text-white",
+            plan.pick ? "bg-accent text-white hover:bg-accent-ink" : "border border-accent text-accent hover:bg-accent hover:text-white",
           )}
         >
           {custom ? "Hubungi tim kami" : `Pilih ${plan.name}`}

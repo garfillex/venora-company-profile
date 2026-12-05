@@ -26,7 +26,7 @@ export function Navbar() {
             <li key={l.href}>
               <a
                 href={l.href}
-                className="text-sm font-medium text-stone transition-colors duration-200 hover:text-ink"
+                className="text-sm font-medium text-stone transition-colors duration-200 hover:text-accent"
               >
                 {l.label}
               </a>

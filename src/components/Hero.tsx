@@ -125,14 +125,14 @@ const VENUES: Venue[] = [
 ];
 
 const STATUS: Record<Status, { label: string; block: string; dot: string }> = {
-  lunas: { label: "Lunas", block: "bg-ink text-white border-ink", dot: "bg-ink" },
-  dp: { label: "DP", block: "bg-white text-ink border-ink", dot: "border border-ink bg-white" },
+  lunas: { label: "Lunas", block: "bg-accent text-white border-accent", dot: "bg-accent" },
+  dp: { label: "DP", block: "bg-[#FEF3C7] text-warn border-warn", dot: "border border-warn bg-[#FEF3C7]" },
   verifikasi: {
     label: "Perlu cek",
-    block: "bg-accent-soft text-accent-ink border-accent border-dashed",
-    dot: "border border-dashed border-accent bg-accent-soft",
+    block: "bg-lime text-lime-ink border-lime-ink/40 border-dashed",
+    dot: "border border-dashed border-lime-ink/40 bg-lime",
   },
-  member: { label: "Member", block: "bg-stone text-white border-stone", dot: "bg-stone" },
+  member: { label: "Member", block: "bg-navy text-white border-navy", dot: "bg-navy" },
   blokir: {
     label: "Tutup",
     block:
@@ -225,7 +225,7 @@ function LivePreview() {
             onClick={() => pickVenue(v.id)}
             className={cx(
               "shrink-0 rounded-md px-3 py-1.5 text-[13px] font-semibold transition-colors duration-200",
-              v.id === venueId ? "bg-white text-ink shadow-[0_0_0_1px_#E2E8F0]" : "text-stone hover:text-ink",
+              v.id === venueId ? "bg-navy text-white" : "text-stone hover:bg-white hover:text-navy",
             )}
           >
             {v.tab}
@@ -240,8 +240,8 @@ function LivePreview() {
             <p className="truncate text-sm font-bold text-ink">{venue.name}</p>
             <p className="num truncate text-[11px] text-stone">venora.id/{venue.slug}</p>
           </div>
-          <p className="num flex shrink-0 items-center gap-1.5 text-[11px] text-stone">
-            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+          <p className="num flex shrink-0 items-center gap-1.5 rounded-full bg-[#DCFCE7] px-2 py-0.5 text-[11px] font-medium text-ok">
+            <span className="h-1.5 w-1.5 rounded-full bg-ok" />
             Sab 21 Nov · 18:56
           </p>
         </div>
@@ -308,7 +308,7 @@ function LivePreview() {
                         className={cx(
                           "mx-px truncate rounded-[5px] border px-1.5 text-left text-[11px] font-semibold transition-shadow duration-200",
                           STATUS[s.status].block,
-                          active && "ring-2 ring-accent ring-offset-1",
+                          active && "ring-2 ring-ink ring-offset-2",
                         )}
                         aria-pressed={active}
                         aria-label={`${court} ${s.start}:00, ${s.name}, ${STATUS[s.status].label}`}
@@ -370,13 +370,13 @@ function LivePreview() {
             )}
           </div>
           <div className="p-4">
-            <p className="text-[11px] font-semibold uppercase tracking-wide text-stone">Aktivitas</p>
+            <p className="text-[11px] font-semibold uppercase tracking-wide text-accent">Aktivitas</p>
             <ul className="mt-2 space-y-2">
               {venue.feed.map((f) => (
                 <li key={f.time + f.text} className="flex items-baseline gap-2 text-xs">
                   <span className="num shrink-0 text-muted">{f.time}</span>
                   <span className="min-w-0 flex-1 truncate text-ink">{f.text}</span>
-                  {f.amount !== undefined && <span className="num shrink-0 text-ink">{rp(f.amount)}</span>}
+                  {f.amount !== undefined && <span className="num shrink-0 font-semibold text-ok">{rp(f.amount)}</span>}
                 </li>
               ))}
             </ul>
@@ -405,7 +405,7 @@ function SlotAction({ status }: { status: Status }) {
     status === "verifikasi" ? "Cocokkan & verifikasi" : status === "dp" ? "Terima pelunasan" : "Check-in pemain";
   if (done) {
     return (
-      <p className="mt-3 flex items-center gap-1.5 rounded-md bg-mist px-3 py-2 text-xs font-semibold text-ink">
+      <p className="mt-3 flex items-center gap-1.5 rounded-md bg-[#DCFCE7] px-3 py-2 text-xs font-semibold text-ok">
         <Check size={14} /> Tercatat. Muncul di laporan shift.
       </p>
     );
@@ -413,7 +413,7 @@ function SlotAction({ status }: { status: Status }) {
   return (
     <button
       onClick={() => setDone(true)}
-      className="mt-3 flex w-full items-center justify-center gap-1.5 rounded-md border border-ink px-3 py-2 text-xs font-semibold text-ink transition-colors duration-200 hover:bg-ink hover:text-white"
+      className="mt-3 flex w-full items-center justify-center gap-1.5 rounded-md bg-accent px-3 py-2 text-xs font-semibold text-white transition-colors duration-200 hover:bg-accent-ink"
     >
       <CircleDot size={13} />
       {label}

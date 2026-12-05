@@ -70,19 +70,21 @@ function Block({
   return (
     <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-12">
       <div className={cx("lg:col-span-5", reverse && "lg:order-2")}>
-        <p className="num text-[11px] uppercase tracking-[0.12em] text-accent">{tag}</p>
+        <p className="num inline-block rounded-full bg-lime px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.1em] text-lime-ink">{tag}</p>
         <h3 className="mt-3 text-2xl font-bold leading-tight text-ink sm:text-[32px]">{title}</h3>
         <ul className="mt-6 divide-y divide-line border-y border-line">
           {points.map((p) => (
             <li key={p} className="flex gap-3 py-3 text-[15px] leading-relaxed text-stone">
-              <Check size={16} className="mt-1 shrink-0 text-ink" />
+              <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent text-white">
+                <Check size={12} strokeWidth={3} />
+              </span>
               {p}
             </li>
           ))}
         </ul>
       </div>
       <div className={cx("lg:col-span-7", reverse && "lg:order-1")}>
-        <div className="rounded-xl border border-line bg-paper p-3 sm:p-6">{ui}</div>
+        <div className="rounded-xl bg-accent-soft p-3 shadow-[inset_0_0_0_1px_rgba(37,99,235,.12)] sm:p-6">{ui}</div>
       </div>
     </div>
   );
@@ -146,7 +148,7 @@ function ShiftCloser() {
         <div
           className={cx(
             "mt-3 flex items-center justify-between rounded-md px-3 py-2 text-sm",
-            diff === 0 ? "bg-mist text-ink" : "border border-dashed border-ink bg-white text-ink",
+            diff === 0 ? "bg-[#DCFCE7] text-ok" : "bg-[#FEF3C7] text-warn",
           )}
         >
           <span className="flex items-center gap-1.5">
@@ -169,7 +171,7 @@ function ShiftCloser() {
                   }}
                   className={cx(
                     "rounded-full border px-2.5 py-1 text-xs font-medium transition-colors duration-200",
-                    reason === r ? "border-ink bg-ink text-white" : "border-line text-stone hover:border-ink",
+                    reason === r ? "border-navy bg-navy text-white" : "border-line text-stone hover:border-navy",
                   )}
                 >
                   {r}
@@ -184,7 +186,7 @@ function ShiftCloser() {
           onClick={() => setClosed(true)}
           className={cx(
             "mt-4 w-full rounded-md py-2.5 text-sm font-semibold transition-colors duration-200",
-            canClose ? "bg-ink text-white hover:bg-stone" : "cursor-not-allowed bg-mist text-muted",
+            canClose ? "bg-accent text-white hover:bg-accent-ink" : "cursor-not-allowed bg-mist text-muted",
           )}
         >
           {closed ? "Shift ditutup · laporan terkirim ke pemilik" : "Tutup shift"}
@@ -260,11 +262,11 @@ function BookingPicker() {
         </dl>
         <div className="mt-3 border-t border-dashed border-line pt-3">
           <p className="text-[11px] text-stone">Bayar sekarang</p>
-          <p className="num text-xl font-semibold text-ink">{rp(dp + UNIQUE)}</p>
+          <p className="num text-xl font-semibold text-accent">{rp(dp + UNIQUE)}</p>
         </div>
         <div className="mt-auto pt-4">
-          <div className="flex items-center gap-2 rounded-md bg-mist px-2.5 py-2 text-[11px] text-stone">
-            <QrCode size={14} className="shrink-0 text-ink" />
+          <div className="flex items-center gap-2 rounded-md bg-lime px-2.5 py-2 text-[11px] font-medium text-lime-ink">
+            <QrCode size={14} className="shrink-0" />
             Slot ditahan 15 menit sampai QRIS dibayar.
           </div>
         </div>
@@ -330,15 +332,15 @@ function OpenBill() {
           <span className="text-sm text-ink">Bayar patungan</span>
           <Stepper value={people} min={1} max={8} onChange={setPeople} suffix=" orang" />
         </div>
-        <div className="flex items-baseline justify-between rounded-md bg-mist px-3 py-2">
-          <span className="text-xs text-stone">Per orang (dibulatkan Rp500)</span>
-          <span className="num text-base font-semibold text-ink">{rp(per)}</span>
+        <div className="flex items-baseline justify-between rounded-md bg-navy px-3 py-2">
+          <span className="text-xs text-navy-muted">Per orang (dibulatkan Rp500)</span>
+          <span className="num text-base font-semibold text-lime">{rp(per)}</span>
         </div>
         <button
           disabled={!returned}
           className={cx(
             "w-full rounded-md py-2.5 text-sm font-semibold transition-colors duration-200",
-            returned ? "bg-ink text-white hover:bg-stone" : "cursor-not-allowed bg-mist text-muted",
+            returned ? "bg-accent text-white hover:bg-accent-ink" : "cursor-not-allowed bg-mist text-muted",
           )}
         >
           {returned ? `Checkout ${people} pembayaran` : "Menunggu alat sewa kembali"}

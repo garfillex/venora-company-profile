@@ -41,7 +41,7 @@ export function Faq() {
           </p>
           <a
             href="#"
-            className="mt-5 inline-flex rounded-md border border-ink px-4 py-2 text-sm font-semibold text-ink transition-colors duration-200 hover:bg-ink hover:text-white"
+            className="mt-5 inline-flex rounded-md bg-accent px-4 py-2 text-sm font-semibold text-white transition-colors duration-200 hover:bg-accent-ink"
           >
             Chat tim Venora
           </a>
@@ -60,13 +60,17 @@ export function Faq() {
                     className="flex w-full items-start justify-between gap-4 py-5 text-left"
                   >
                     <span className="flex gap-4 text-[16px] font-semibold leading-snug text-ink sm:text-[17px]">
-                      <span className="num pt-0.5 text-xs text-muted">{String(i + 1).padStart(2, "0")}</span>
+                      <span className="num pt-0.5 text-xs font-semibold text-accent">{String(i + 1).padStart(2, "0")}</span>
                       {item.q}
                     </span>
-                    <Plus
-                      size={18}
-                      className={cx("mt-0.5 shrink-0 text-ink transition-transform duration-200", isOpen && "rotate-45")}
-                    />
+                    <span
+                      className={cx(
+                        "flex h-7 w-7 shrink-0 items-center justify-center rounded-full transition-colors duration-200",
+                        isOpen ? "bg-lime text-lime-ink" : "bg-accent-soft text-accent",
+                      )}
+                    >
+                      <Plus size={16} className={cx("transition-transform duration-200", isOpen && "rotate-45")} />
+                    </span>
                   </button>
                 </h3>
                 <div
