@@ -24,14 +24,14 @@ export function Footer() {
   return (
     <footer>
       {/* CTA penutup */}
-      <section className="border-b border-line">
+      <section className="bg-navy">
         <div className="mx-auto grid max-w-6xl gap-8 px-4 py-16 sm:px-6 sm:py-20 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
-            <h2 className="text-[32px] font-extrabold leading-[1.05] text-ink sm:text-[48px]">
+            <h2 className="text-[32px] font-extrabold leading-[1.05] text-white sm:text-[48px]">
               Malam ini, tutup shift
-              <br className="hidden sm:block" /> dalam lima menit.
+              <br className="hidden sm:block" /> <span className="text-lime">dalam lima menit.</span>
             </h2>
-            <p className="mt-4 max-w-lg text-base text-stone">
+            <p className="mt-4 max-w-lg text-base text-navy-muted">
               Daftar pakai nomor WhatsApp, isi lapangan dan harga, lalu bagikan link booking Anda. Tim kami siap
               membantu kalau ada yang macet.
             </p>
@@ -39,12 +39,12 @@ export function Footer() {
           <div className="flex flex-col gap-3 lg:col-span-4 lg:items-end">
             <a
               href="#mulai"
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-accent px-6 py-3 text-[15px] font-semibold text-white transition-colors duration-200 hover:bg-accent-ink"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-lime px-6 py-3 text-[15px] font-semibold text-lime-ink transition-colors duration-200 hover:bg-[#BEF264]"
             >
               Mulai Gratis
               <ArrowRight size={16} />
             </a>
-            <p className="num text-xs text-stone">Gratis untuk memulai · Tanpa kartu kredit</p>
+            <p className="num text-xs text-navy-muted">Gratis untuk memulai · Tanpa kartu kredit</p>
           </div>
         </div>
       </section>

@@ -143,51 +143,51 @@ const STATUS: Record<Status, { label: string; block: string; dot: string }> = {
 
 export function Hero() {
   return (
-    <section className="border-b border-line">
+    <section className="bg-navy">
       <div className="mx-auto grid max-w-6xl gap-12 px-4 pb-16 pt-12 sm:px-6 sm:pt-20 lg:grid-cols-12 lg:gap-10 lg:pb-24">
         <div className="min-w-0 lg:col-span-5 lg:pt-6">
-          <p className="num inline-flex items-center gap-2 rounded-full border border-line px-3 py-1 text-[11px] uppercase tracking-[0.1em] text-stone">
-            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+          <p className="num inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-[11px] uppercase tracking-[0.1em] text-navy-muted">
+            <span className="h-1.5 w-1.5 rounded-full bg-lime" />
             Untuk venue padel, futsal, badminton
           </p>
-          <h1 className="mt-6 text-[40px] font-extrabold leading-[1.02] text-ink sm:text-[56px] lg:text-[44px] xl:text-[58px]">
+          <h1 className="mt-6 text-[40px] font-extrabold leading-[1.02] text-white sm:text-[56px] lg:text-[44px] xl:text-[58px]">
             Lapangan penuh.
             <br />
             Kas cocok.
             <br />
-            <span className="text-stone">Pulang tepat waktu.</span>
+            <span className="text-lime">Pulang tepat waktu.</span>
           </h1>
-          <p className="mt-6 max-w-md text-base leading-relaxed text-stone sm:text-[17px]">
+          <p className="mt-6 max-w-md text-base leading-relaxed text-navy-muted sm:text-[17px]">
             Jadwal, booking online, kasir, dan tutup shift di satu aplikasi.
-            Semua fitur ada di paket gratis. Tidak ada biaya per modul.
+            Semua fitur ada di setiap paket. Tidak ada biaya per modul.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
             <a
               id="mulai"
               href="#harga"
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-accent px-5 py-3 text-[15px] font-semibold text-white transition-colors duration-200 hover:bg-accent-ink"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-lime px-5 py-3 text-[15px] font-semibold text-lime-ink transition-colors duration-200 hover:bg-[#BEF264]"
             >
               Mulai Gratis
               <ArrowRight size={16} />
             </a>
             <a
               href="#fitur"
-              className="inline-flex items-center justify-center rounded-md border border-line px-5 py-3 text-[15px] font-semibold text-ink transition-colors duration-200 hover:border-ink"
+              className="inline-flex items-center justify-center rounded-md border border-white/25 px-5 py-3 text-[15px] font-semibold text-white transition-colors duration-200 hover:border-white"
             >
               Lihat cara kerjanya
             </a>
           </div>
-          <p className="num mt-4 text-xs text-stone">Gratis untuk memulai · Tanpa kartu kredit · Siap dalam 10 menit</p>
+          <p className="num mt-4 text-xs text-navy-muted">Gratis untuk memulai · Tanpa kartu kredit · Siap dalam 10 menit</p>
 
-          <dl className="mt-10 grid max-w-md grid-cols-3 border-t border-line pt-6">
+          <dl className="mt-10 grid max-w-md grid-cols-3 border-t border-white/15 pt-6">
             {[
               ["≤2 dtk", "jadwal sinkron antar tablet"],
               ["Rp0", "biaya tambahan per modul"],
               ["QRIS", "dicocokkan otomatis"],
             ].map(([k, v]) => (
               <div key={k} className="pr-3">
-                <dt className="num text-lg font-semibold text-ink">{k}</dt>
-                <dd className="mt-1 text-xs leading-snug text-stone">{v}</dd>
+                <dt className="num text-lg font-semibold text-white">{k}</dt>
+                <dd className="mt-1 text-xs leading-snug text-navy-muted">{v}</dd>
               </div>
             ))}
           </dl>
@@ -214,7 +214,7 @@ function LivePreview() {
   }
 
   return (
-    <div className="rounded-xl border border-line bg-paper p-2 sm:p-3">
+    <div className="rounded-xl bg-paper p-2 shadow-[0_18px_40px_-22px_rgba(15,23,42,.45)] sm:p-3">
       {/* Tab segmen */}
       <div role="tablist" aria-label="Contoh venue" className="flex gap-1 overflow-x-auto pb-2 sm:pb-3">
         {VENUES.map((v) => (

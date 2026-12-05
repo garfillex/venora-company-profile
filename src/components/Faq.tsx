@@ -7,8 +7,8 @@ import { SectionHead } from "./SectionHead";
 
 const QA = [
   {
-    q: "Benar semua fitur ada di paket Gratis?",
-    a: "Benar. Booking online, kasir, QRIS, tutup shift, member, dan laporan bisa dipakai di paket Gratis. Batasnya ada di kapasitas: 1 venue, 2 lapangan, 1 tablet. Kalau venue Anda lebih besar, naik paket.",
+    q: "Apa bedanya Basic, Medium, dan Enterprise?",
+    a: "Fiturnya sama persis. Booking online, kasir, QRIS, tutup shift, member, dan laporan ada di semua paket. Yang berbeda kapasitas: jumlah venue, lapangan, tablet, dan staf. Di Enterprise, semua batas itu diatur sesuai kebutuhan Anda, termasuk integrasi dan laporan khusus.",
   },
   {
     q: "Kalau internet di venue putus, kasir bagaimana?",

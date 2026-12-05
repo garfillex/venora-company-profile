@@ -7,7 +7,7 @@ import { SectionHead } from "./SectionHead";
 type Plan = {
   id: string;
   name: string;
-  monthly: number;
+  monthly: number | null; // null = harga disepakati (Enterprise)
   forWho: string;
   cap: [string, string][];
   pick?: boolean;
@@ -24,19 +24,6 @@ const MODULES = [
 ];
 
 const PLANS: Plan[] = [
-  {
-    id: "gratis",
-    name: "Gratis",
-    monthly: 0,
-    forWho: "Coba dengan booking sungguhan.",
-    cap: [
-      ["Venue", "1"],
-      ["Lapangan", "2"],
-      ["Tablet kasir", "1"],
-      ["Akun staf", "2"],
-      ["Riwayat", "3 bln"],
-    ],
-  },
   {
     id: "basic",
     name: "Basic",
@@ -65,16 +52,17 @@ const PLANS: Plan[] = [
     ],
   },
   {
-    id: "pro",
-    name: "Pro",
-    monthly: 1_190_000,
-    forWho: "Sport center dan grup venue.",
+    id: "enterprise",
+    name: "Enterprise",
+    monthly: null,
+    forWho: "Sport center dan grup venue. Semua bisa diatur.",
     cap: [
-      ["Venue", "5"],
-      ["Lapangan", "Tanpa batas"],
-      ["Tablet kasir", "15"],
-      ["Akun staf", "Tanpa batas"],
-      ["Riwayat", "Tanpa batas"],
+      ["Venue", "Bebas"],
+      ["Lapangan", "Bebas"],
+      ["Tablet kasir", "Bebas"],
+      ["Akun staf", "Bebas"],
+      ["Riwayat", "Bebas"],
+      ["Integrasi & laporan khusus", "Bisa"],
     ],
   },
 ];
@@ -119,18 +107,14 @@ export function Pricing() {
           </div>
         </div>
 
-        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid gap-4 md:grid-cols-3">
           {PLANS.map((p, i) => (
             <Receipt key={p.id} plan={p} yearly={yearly} no={i + 1} />
           ))}
         </div>
 
         <p className="mt-8 text-sm text-stone">
-          Lebih dari 5 venue atau butuh integrasi sendiri?{" "}
-          <a href="#bantuan" className="font-semibold text-ink underline decoration-line underline-offset-4 hover:decoration-ink">
-            Bicara dengan tim kami
-          </a>
-          .
+          Enterprise dihitung dari kebutuhan Anda: jumlah venue, lapangan, perangkat, dan integrasi.
         </p>
       </div>
     </section>
@@ -138,8 +122,10 @@ export function Pricing() {
 }
 
 function Receipt({ plan, yearly, no }: { plan: Plan; yearly: boolean; no: number }) {
-  const total = yearly ? plan.monthly * 10 : plan.monthly;
-  const perMonth = yearly ? Math.round((plan.monthly * 10) / 12) : plan.monthly;
+  const custom = plan.monthly === null;
+  const monthly = plan.monthly ?? 0;
+  const total = yearly ? monthly * 10 : monthly;
+  const perMonth = yearly ? Math.round((monthly * 10) / 12) : monthly;
 
   return (
     <div className="relative">
@@ -166,7 +152,7 @@ function Receipt({ plan, yearly, no }: { plan: Plan; yearly: boolean; no: number
           <h3 className="mt-1 text-xl font-extrabold text-ink">{plan.name}</h3>
           <p className="mt-1 text-xs text-stone">{plan.forWho}</p>
           <p className="num mt-2 text-[10px] text-muted">
-            NO. {String(no).padStart(4, "0")} · {yearly ? "12 BULAN" : "1 BULAN"}
+            NO. {String(no).padStart(4, "0")} · {custom ? "SESUAI KONTRAK" : yearly ? "12 BULAN" : "1 BULAN"}
           </p>
         </header>
 
@@ -197,24 +183,20 @@ function Receipt({ plan, yearly, no }: { plan: Plan; yearly: boolean; no: number
 
         <div className="num flex items-baseline justify-between">
           <span className="text-xs font-semibold uppercase tracking-wider text-ink">Total</span>
-          <span className="text-2xl font-bold text-ink lg:text-xl xl:text-2xl">{rp(total)}</span>
+          <span className="text-2xl font-bold text-ink">{custom ? "Custom" : rp(total)}</span>
         </div>
         <p className="num mt-1 text-right text-[11px] text-stone">
-          {plan.monthly === 0
-            ? "selamanya"
-            : yearly
-              ? `/tahun · setara ${rp(perMonth)}/bln`
-              : "/bulan"}
+          {custom ? "harga sesuai kebutuhan" : yearly ? `/tahun · setara ${rp(perMonth)}/bln` : "/bulan"}
         </p>
 
         <a
-          href="#mulai"
+          href={custom ? "#bantuan" : "#mulai"}
           className={cx(
             "mt-6 block rounded-md py-2.5 text-center text-sm font-semibold transition-colors duration-200",
             plan.pick ? "bg-accent text-white hover:bg-accent-ink" : "border border-ink text-ink hover:bg-ink hover:text-white",
           )}
         >
-          {plan.monthly === 0 ? "Mulai Gratis" : `Pilih ${plan.name}`}
+          {custom ? "Hubungi tim kami" : `Pilih ${plan.name}`}
         </a>
         <p className="num mt-3 text-center text-[10px] text-muted">*** TERIMA KASIH ***</p>
       </article>
