@@ -26,7 +26,7 @@ export function Footer() {
     <footer>
       {/* CTA penutup */}
       <section className="bg-navy">
-        <div className="mx-auto grid max-w-[1240px] gap-8 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-12 lg:items-end">
+        <div className="mx-auto grid max-w-[1240px] gap-8 px-4 py-14 sm:px-6 sm:py-20 lg:py-24 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
             <h2 className="text-[34px] font-extrabold leading-[1.04] tracking-[-0.04em] text-white sm:text-[48px] lg:text-[56px]">
               Coba dulu dengan <span className="text-lime">jadwal venue Anda.</span>

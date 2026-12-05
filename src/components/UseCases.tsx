@@ -130,7 +130,7 @@ export function UseCases() {
 
   return (
     <section id="solusi" className="border-b border-line bg-paper">
-      <div className="mx-auto max-w-[1240px] px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
+      <div className="mx-auto max-w-[1240px] px-4 py-16 sm:px-6 sm:py-20 lg:pb-24 lg:pt-28">
         <SectionHead
           index="01"
           label="Solusi"
