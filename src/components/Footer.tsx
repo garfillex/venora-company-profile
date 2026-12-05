@@ -1,0 +1,86 @@
+import { ArrowRight } from "lucide-react";
+import { Logo } from "./Logo";
+
+const COLS = [
+  {
+    title: "Produk",
+    links: ["Jadwal & booking", "Kasir & open bill", "Tutup shift", "Member rutin", "Laporan"],
+  },
+  {
+    title: "Solusi",
+    links: ["Padel & tenis", "Futsal & mini soccer", "Badminton & GOR", "Banyak venue"],
+  },
+  {
+    title: "Harga",
+    links: ["Paket & harga", "Bandingkan paket", "Untuk grup venue"],
+  },
+  {
+    title: "Bantuan",
+    links: ["Pertanyaan umum", "Panduan mulai", "Status layanan", "Hubungi kami"],
+  },
+];
+
+export function Footer() {
+  return (
+    <footer>
+      {/* CTA penutup */}
+      <section className="border-b border-line">
+        <div className="mx-auto grid max-w-6xl gap-8 px-4 py-16 sm:px-6 sm:py-20 lg:grid-cols-12 lg:items-end">
+          <div className="lg:col-span-8">
+            <h2 className="text-[32px] font-extrabold leading-[1.05] text-ink sm:text-[48px]">
+              Malam ini, tutup shift
+              <br className="hidden sm:block" /> dalam lima menit.
+            </h2>
+            <p className="mt-4 max-w-lg text-base text-stone">
+              Daftar pakai nomor WhatsApp, isi lapangan dan harga, lalu bagikan link booking Anda. Tim kami siap
+              membantu kalau ada yang macet.
+            </p>
+          </div>
+          <div className="flex flex-col gap-3 lg:col-span-4 lg:items-end">
+            <a
+              href="#mulai"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-accent px-6 py-3 text-[15px] font-semibold text-white transition-colors duration-200 hover:bg-accent-ink"
+            >
+              Mulai Gratis
+              <ArrowRight size={16} />
+            </a>
+            <p className="num text-xs text-stone">Gratis untuk memulai · Tanpa kartu kredit</p>
+          </div>
+        </div>
+      </section>
+
+      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-6">
+          <div className="lg:col-span-2">
+            <Logo />
+            <p className="mt-3 max-w-xs text-sm leading-relaxed text-stone">
+              Kasir dan booking untuk venue olahraga di Indonesia.
+            </p>
+          </div>
+          {COLS.map((c) => (
+            <nav key={c.title} aria-label={c.title}>
+              <p className="num text-[11px] uppercase tracking-[0.12em] text-ink">{c.title}</p>
+              <ul className="mt-3 space-y-2">
+                {c.links.map((l) => (
+                  <li key={l}>
+                    <a href="#" className="text-sm text-stone transition-colors duration-200 hover:text-ink">
+                      {l}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          ))}
+        </div>
+
+        <div className="mt-12 flex flex-col gap-3 border-t border-line pt-6 text-xs text-stone sm:flex-row sm:items-center sm:justify-between">
+          <p className="num">© 2026 Venora</p>
+          <div className="flex gap-5">
+            <a href="#" className="hover:text-ink">Syarat layanan</a>
+            <a href="#" className="hover:text-ink">Kebijakan privasi</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}

@@ -1,0 +1,90 @@
+"use client";
+
+import { useState } from "react";
+import { Plus } from "lucide-react";
+import { cx } from "@/lib/format";
+import { SectionHead } from "./SectionHead";
+
+const QA = [
+  {
+    q: "Benar semua fitur ada di paket Gratis?",
+    a: "Benar. Booking online, kasir, QRIS, tutup shift, member, dan laporan bisa dipakai di paket Gratis. Batasnya ada di kapasitas: 1 venue, 2 lapangan, 1 tablet. Kalau venue Anda lebih besar, naik paket.",
+  },
+  {
+    q: "Kalau internet di venue putus, kasir bagaimana?",
+    a: "Jadwal dan data terakhir tetap bisa dibaca di tablet, dan banner merah muncul. Transaksi baru dan perubahan jadwal ditahan sampai koneksi kembali, supaya tidak ada dua orang memesan slot yang sama. Untuk jaga-jaga, hotspot dari HP sudah cukup.",
+  },
+  {
+    q: "Perangkat apa yang perlu saya beli?",
+    a: "Kalau sudah punya tablet Android, tidak perlu beli apa-apa. Backoffice dibuka dari browser di laptop atau HP. Printer struk thermal bluetooth 58 mm opsional.",
+  },
+  {
+    q: "Bagaimana uang dari booking online sampai ke saya?",
+    a: "Pembayaran QRIS masuk ke akun pembayaran venue Anda, bukan ditahan Venora. Kode unik di nominal membuat setiap pembayaran otomatis cocok dengan booking-nya. Biaya QRIS mengikuti ketentuan penyedia pembayaran dan ditampilkan sebelum Anda mengaktifkannya.",
+  },
+  {
+    q: "Saya masih pakai buku dan Excel. Pindahnya repot?",
+    a: "Tidak. Daftar lapangan, harga per jam, dan member rutin bisa diisi dalam satu sore. Booking yang sudah ada untuk minggu depan cukup diinput ulang atau dikirim ke tim kami dalam format Excel, nanti kami bantu masukkan.",
+  },
+];
+
+export function Faq() {
+  const [open, setOpen] = useState<number | null>(0);
+
+  return (
+    <section id="bantuan" className="border-b border-line bg-paper">
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-16 sm:px-6 sm:py-24 lg:grid-cols-12">
+        <div className="lg:col-span-4">
+          <SectionHead index="05" label="Bantuan" title="Yang biasanya ditanyakan dulu." />
+          <p className="mt-4 text-sm text-stone">
+            Masih ragu? Tanya langsung lewat WhatsApp. Yang membalas orang, bukan bot.
+          </p>
+          <a
+            href="#"
+            className="mt-5 inline-flex rounded-md border border-ink px-4 py-2 text-sm font-semibold text-ink transition-colors duration-200 hover:bg-ink hover:text-white"
+          >
+            Chat tim Venora
+          </a>
+        </div>
+
+        <ul className="border-t border-line lg:col-span-8">
+          {QA.map((item, i) => {
+            const isOpen = open === i;
+            return (
+              <li key={item.q} className="border-b border-line">
+                <h3>
+                  <button
+                    onClick={() => setOpen(isOpen ? null : i)}
+                    aria-expanded={isOpen}
+                    aria-controls={`faq-${i}`}
+                    className="flex w-full items-start justify-between gap-4 py-5 text-left"
+                  >
+                    <span className="flex gap-4 text-[16px] font-semibold leading-snug text-ink sm:text-[17px]">
+                      <span className="num pt-0.5 text-xs text-muted">{String(i + 1).padStart(2, "0")}</span>
+                      {item.q}
+                    </span>
+                    <Plus
+                      size={18}
+                      className={cx("mt-0.5 shrink-0 text-ink transition-transform duration-200", isOpen && "rotate-45")}
+                    />
+                  </button>
+                </h3>
+                <div
+                  id={`faq-${i}`}
+                  className={cx(
+                    "grid transition-[grid-template-rows] duration-200",
+                    isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]",
+                  )}
+                >
+                  <div className="overflow-hidden">
+                    <p className="pb-5 pl-9 pr-8 text-[15px] leading-relaxed text-stone">{item.a}</p>
+                  </div>
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    </section>
+  );
+}
