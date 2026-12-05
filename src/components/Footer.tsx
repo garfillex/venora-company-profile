@@ -32,19 +32,18 @@ export function Footer() {
               <br className="hidden sm:block" /> <span className="text-lime">dalam lima menit.</span>
             </h2>
             <p className="mt-4 max-w-lg text-base text-navy-muted">
-              Daftar pakai nomor WhatsApp, isi lapangan dan harga, lalu bagikan link booking Anda. Tim kami siap
-              membantu kalau ada yang macet.
+              Ceritakan venue Anda. Kami tunjukkan Venora dengan lapangan dan harga Anda sendiri, lalu bantu pasang sampai jalan.
             </p>
           </div>
           <div className="flex flex-col gap-3 lg:col-span-4 lg:items-end">
             <a
-              href="#mulai"
+              href="#bantuan"
               className="inline-flex items-center justify-center gap-2 rounded-md bg-lime px-6 py-3 text-[15px] font-semibold text-lime-ink transition-colors duration-200 hover:bg-[#BEF264]"
             >
-              Mulai Gratis
+              Minta Demo
               <ArrowRight size={16} />
             </a>
-            <p className="num text-xs text-navy-muted">Gratis untuk memulai · Tanpa kartu kredit</p>
+            <p className="num text-xs text-navy-muted">Demo bersama tim kami · Tanpa komitmen</p>
           </div>
         </div>
       </section>

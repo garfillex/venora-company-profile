@@ -190,7 +190,7 @@ function Receipt({ plan, yearly, no }: { plan: Plan; yearly: boolean; no: number
         </p>
 
         <a
-          href={custom ? "#bantuan" : "#mulai"}
+          href="#bantuan"
           className={cx(
             "mt-6 block rounded-md py-2.5 text-center text-sm font-semibold transition-colors duration-200",
             plan.pick ? "bg-accent text-white hover:bg-accent-ink" : "border border-ink text-ink hover:bg-ink hover:text-white",

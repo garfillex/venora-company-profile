@@ -164,10 +164,10 @@ export function Hero() {
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
             <a
               id="mulai"
-              href="#harga"
+              href="#bantuan"
               className="inline-flex items-center justify-center gap-2 rounded-md bg-lime px-5 py-3 text-[15px] font-semibold text-lime-ink transition-colors duration-200 hover:bg-[#BEF264]"
             >
-              Mulai Gratis
+              Minta Demo
               <ArrowRight size={16} />
             </a>
             <a
@@ -177,7 +177,7 @@ export function Hero() {
               Lihat cara kerjanya
             </a>
           </div>
-          <p className="num mt-4 text-xs text-navy-muted">Gratis untuk memulai · Tanpa kartu kredit · Siap dalam 10 menit</p>
+          <p className="num mt-4 text-xs text-navy-muted">Demo bersama tim kami · Tanpa komitmen</p>
 
           <dl className="mt-10 grid max-w-md grid-cols-3 border-t border-white/15 pt-6">
             {[

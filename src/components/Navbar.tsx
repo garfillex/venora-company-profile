@@ -42,10 +42,10 @@ export function Navbar() {
             Masuk
           </a>
           <a
-            href="#mulai"
+            href="#bantuan"
             className="rounded-md bg-accent px-4 py-2 text-sm font-semibold text-white transition-colors duration-200 hover:bg-accent-ink"
           >
-            Mulai Gratis
+            Minta Demo
           </a>
         </div>
 
@@ -80,8 +80,8 @@ export function Navbar() {
             <a href="#masuk" className="rounded-md border border-line py-2.5 text-center text-sm font-semibold text-ink">
               Masuk
             </a>
-            <a href="#mulai" className="rounded-md bg-accent py-2.5 text-center text-sm font-semibold text-white">
-              Mulai Gratis
+            <a href="#bantuan" className="rounded-md bg-accent py-2.5 text-center text-sm font-semibold text-white">
+              Minta Demo
             </a>
           </div>
         </div>
